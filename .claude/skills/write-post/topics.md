@@ -34,7 +34,7 @@
 
 ## dev
 
-- [ ] Compose State와 remember, rememberSaveable 정리
+- [x] Compose State와 remember, rememberSaveable 정리
 - [ ] Compose LaunchedEffect·DisposableEffect·SideEffect 차이
 - [ ] Kotlin Coroutines Flow 기초 — cold flow와 hot flow
 - [ ] StateFlow와 SharedFlow 비교
@@ -50,3 +50,4 @@
 ## 기록
 
 - 2026-09-17 stock brokerage-account-types
+- 2026-12-12 dev compose-state-remember
