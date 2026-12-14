@@ -20,7 +20,7 @@
 ## realestate
 
 - [ ] 전세사기 예방 체크리스트
-- [ ] 아파트 매매 계약 절차 한눈에 보기
+- [x] 아파트 매매 계약 절차 한눈에 보기
 - [ ] 중개보수(복비) 구조 이해하기
 - [ ] 확정일자와 전입신고, 대항력과 우선변제권
 - [ ] 재건축과 재개발의 차이
@@ -50,3 +50,4 @@
 ## 기록
 
 - 2026-09-17 stock brokerage-account-types
+- 2026-12-14 realestate apartment-purchase-process
