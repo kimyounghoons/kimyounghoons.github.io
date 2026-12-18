@@ -36,7 +36,7 @@
 
 - [ ] Compose State와 remember, rememberSaveable 정리
 - [ ] Compose LaunchedEffect·DisposableEffect·SideEffect 차이
-- [ ] Kotlin Coroutines Flow 기초 — cold flow와 hot flow
+- [x] Kotlin Coroutines Flow 기초 — cold flow와 hot flow
 - [ ] StateFlow와 SharedFlow 비교
 - [ ] Compose Navigation 기본 사용법
 - [ ] Hilt로 의존성 주입 시작하기
@@ -50,3 +50,4 @@
 ## 기록
 
 - 2026-09-17 stock brokerage-account-types
+- 2026-12-18 dev kotlin-flow-cold-hot
