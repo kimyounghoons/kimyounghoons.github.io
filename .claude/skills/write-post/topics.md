@@ -38,7 +38,7 @@
 - [ ] Compose LaunchedEffect·DisposableEffect·SideEffect 차이
 - [ ] Kotlin Coroutines Flow 기초 — cold flow와 hot flow
 - [ ] StateFlow와 SharedFlow 비교
-- [ ] Compose Navigation 기본 사용법
+- [x] Compose Navigation 기본 사용법
 - [ ] Hilt로 의존성 주입 시작하기
 - [ ] Kotlin sealed class와 sealed interface 활용
 - [ ] Compose LazyColumn 성능 팁 — key와 contentType
@@ -50,3 +50,4 @@
 ## 기록
 
 - 2026-09-17 stock brokerage-account-types
+- 2026-12-24 dev compose-navigation-basics
