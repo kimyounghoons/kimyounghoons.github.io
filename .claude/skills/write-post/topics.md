@@ -41,7 +41,7 @@
 - [ ] Compose Navigation 기본 사용법
 - [ ] Hilt로 의존성 주입 시작하기
 - [ ] Kotlin sealed class와 sealed interface 활용
-- [ ] Compose LazyColumn 성능 팁 — key와 contentType
+- [x] Compose LazyColumn 성능 팁 — key와 contentType
 - [ ] Kotlin scope 함수 let·run·apply·also·with 정리
 - [ ] Android ViewModel과 SavedStateHandle
 - [ ] Compose 안정성(Stability)과 불필요한 Recomposition 줄이기
@@ -50,3 +50,4 @@
 ## 기록
 
 - 2026-09-17 stock brokerage-account-types
+- 2027-01-02 dev compose-lazycolumn-key-contenttype
